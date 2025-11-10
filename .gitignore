@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Environment/config files
+.env
+request_api_key.txt
+
+# VS Code settings (opcional)
+.vscode/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
